@@ -1,5 +1,8 @@
 # Monte Carlo Simulation of (2+1)-dimensional Causal Dynamical Triangulations
 
+## Usage
+See `example/` for example usage of this simulator with a guide.
+
 ## Citation
 If you use this codebase or expand upon it, please consider citing
 
